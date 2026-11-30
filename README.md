@@ -87,4 +87,4 @@ Financial modelling (DCF, IRR/NPV, leveraged returns, amortization), scenario an
 This is an analytical portfolio project, not financial advice. Returns are pre-tax, and the market data reflects sources available as of November 2026.
 
 ---
-**Author:** Olamide Abioro, Data Analyst · Data Analytics (Distinction), National College of Ireland
+**Author:** Olamide Abioro, Data Analyst · MSc Data Analytics (First Class), National College of Ireland
